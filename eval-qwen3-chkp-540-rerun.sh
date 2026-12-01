@@ -1,4 +1,4 @@
-export OPENAI_API_KEY="<API_KEY>"
+: "${OPENAI_API_KEY:?Set OPENAI_API_KEY in your environment (see .env.example)}"
 
 tau2 run \
 --domain retail \

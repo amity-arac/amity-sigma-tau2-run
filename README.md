@@ -31,7 +31,7 @@ vllm serve amityco/amax-sigma-thinking-v1r \
 ```
 
 2. run evaluation script
-add the OPENAI_API_KEY in file eval-qwen3-chkp-540-rerun.sh then
+set OPENAI_API_KEY in your shell (`export OPENAI_API_KEY=...`) or in a git-ignored `.env` (see `.env.example`; load it with `set -a; source .env; set +a`), never in the script, then
 ```bash
 bash eval-qwen3-chkp-540-rerun.sh
 ```

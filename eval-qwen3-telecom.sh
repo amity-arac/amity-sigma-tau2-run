@@ -1,4 +1,4 @@
-export OPENAI_API_KEY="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"
+: "${OPENAI_API_KEY:?Set OPENAI_API_KEY in your environment (see .env.example)}"
 
 tau2 run \
 --domain telecom \
